@@ -1,57 +1,44 @@
 Torneo Interfacultades 2025
+Proyecto de base de datos relacional desarrollado para administrar un torneo universitario de básquet, contemplando equipos, inscripciones a torneos, jugadores, estadios, partidos, resultados, clasificación y lesiones.
+El objetivo principal del proyecto es aplicar conceptos de modelado relacional, integridad de datos, SQL programable y transacciones, incorporando reglas de negocio directamente en la capa de base de datos.
 
-Este proyecto es una base de datos en MySQL pensada para administrar un torneo universitario de básquet.
+Nota sobre versión: el proyecto original no fija una versión exacta de MySQL.
+Antes de ejecutarlo, puede verificarse la versión instalada con:   SELECT VERSION();
 
+====================================================================================
 La idea principal fue organizar en una sola base la información de:
 
 torneos;
-
 equipos;
-
 jugadores;
-
 estadios;
-
 partidos;
-
 resultados;
-
 clasificación;
-
 lesiones.
+
+
 
 ¿Qué problema resuelve?
 
 En un torneo hay muchos datos relacionados entre sí. Si no están bien organizados, pueden aparecer duplicados o inconsistencias.
-
 Para evitar eso, diseñé un modelo relacional donde cada tabla cumple una función específica y se conecta con las demás mediante claves primarias y foráneas.
-
 Una decisión importante fue crear la tabla equipo_torneo, que permite representar la participación de un equipo en un torneo concreto.
-
 De esta forma, un mismo equipo puede participar en distintos torneos sin mezclar jugadores, partidos o estadísticas.
-
 Tecnologías utilizadas
-
 MySQL
 
 SQL
 
 Primary Keys y Foreign Keys
-
 Restricciones UNIQUE
-
 Views
-
 Functions
-
 Stored Procedures
-
 Triggers
-
 Transactions
 
-¿Qué implementé?
-
+=====================================================================
 El proyecto contiene:
 
 8 tablas principales;
@@ -64,8 +51,8 @@ El proyecto contiene:
 
 3 triggers;
 
-datos de prueba para ejecutar consultas.
 
+Datos de prueba para ejecutar consultas.
 Por ejemplo, se pueden consultar:
 
 SELECT *
@@ -80,15 +67,10 @@ Reglas de negocio
 Además de guardar información, la base valida algunas reglas automáticamente.
 
 Por ejemplo:
-
 un equipo no puede inscribirse dos veces en el mismo torneo;
-
 un jugador no puede cambiar directamente de equipo;
-
 no se pueden programar dos partidos en el mismo estadio, fecha y horario;
-
 el registro de lesiones valida los datos antes de guardarlos.
-
 Para algunas de estas validaciones utilicé triggers y SIGNAL.
 
 Transacciones
@@ -101,7 +83,7 @@ ROLLBACK;
 
 Si ocurre un error, la operación se revierte para evitar guardar información incompleta.
 
-¿Qué aprendí con este proyecto?
+---====================================================================================---
 
 Este proyecto me permitió practicar conceptos importantes relacionados con bases de datos y un rol DBA:
 
@@ -123,25 +105,19 @@ manejo de errores.
 
 Mejoras futuras
 
+
 Si tuviera que llevar este proyecto a un entorno productivo, agregaría:
-
 índices basados en las consultas reales;
-
 usuarios y permisos con mínimo privilegio;
-
 backups y pruebas de restauración;
-
 monitoreo;
-
 migraciones versionadas;
-
-más validaciones de reglas de negocio.
-
+más validaciones de reglas de negocio
 Ejecución
-
 El archivo principal es:
 
 POBLITI_CAMILO.sql
+
 
 Puede ejecutarse desde MySQL Workbench o desde un cliente MySQL.
 
