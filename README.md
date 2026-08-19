@@ -1,10 +1,10 @@
+====================================================================================
 Torneo Interfacultades 2025
 Proyecto de base de datos relacional desarrollado para administrar un torneo universitario de básquet, contemplando equipos, inscripciones a torneos, jugadores, estadios, partidos, resultados, clasificación y lesiones.
 El objetivo principal del proyecto es aplicar conceptos de modelado relacional, integridad de datos, SQL programable y transacciones, incorporando reglas de negocio directamente en la capa de base de datos.
-
-Nota sobre versión: el proyecto original no fija una versión exacta de MySQL.
-Antes de ejecutarlo, puede verificarse la versión instalada con:   SELECT VERSION();
-
+## Requisitos
+- MySQL Server 8.0.34
+- MySQL Workbench
 ====================================================================================
 La idea principal fue organizar en una sola base la información de:
 
