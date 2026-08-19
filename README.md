@@ -18,8 +18,9 @@ El objetivo principal del proyecto es aplicar conceptos de modelado relacional, 
 
 
 
-
-La idea principal fue organizar en una sola base la información de:
+## Organización:
+  
+idea principal fue organizar en una sola base la información de:
 
 torneos;
 equipos;
