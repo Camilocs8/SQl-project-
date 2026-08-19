@@ -5,6 +5,7 @@ El objetivo principal del proyecto es aplicar conceptos de modelado relacional, 
 ## Requisitos
 - MySQL Server 8.0.34
 - MySQL Workbench
+
 ====================================================================================
 La idea principal fue organizar en una sola base la información de:
 
