@@ -1,7 +1,10 @@
+
 -- ============================================
 -- PROYECTO FINAL: TORNEO INTERFACULTADES 2025
 -- Autor: Camilo Pobliti (modelo normalizado)
+-- VERSIÓN: 8.0.34
 -- ============================================
+
 
 DROP DATABASE IF EXISTS torneointerfacultades1;
 CREATE DATABASE IF NOT EXISTS torneointerfacultades1;
